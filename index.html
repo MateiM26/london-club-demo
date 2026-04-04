@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<!-- Primary SEO -->
+<title>London Club București | Club de Biliard & Snooker Ultracentral</title>
+<meta name="description" content="London Club — cel mai elegant club de biliard și snooker din București. 9 mese pool, 1 masă snooker, saloane private. Str. Biserica Amzei 21-23, lângă Piața Română."/>
+<meta name="keywords" content="club biliard bucuresti, snooker bucuresti, biliard ultracentral, london club, biliard amzei, club biliard sector 1"/>
+<meta name="author" content="London Club București"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://londonclub.ro/"/>
+
+<!-- OpenGraph (Facebook, LinkedIn, WhatsApp) -->
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://londonclub.ro/"/>
+<meta property="og:title" content="London Club București | Club de Biliard & Snooker"/>
+<meta property="og:description" content="Cel mai elegant club de biliard și snooker din București. 9 mese pool, 1 masă snooker, saloane private, bar select. Ultracentral — Str. Biserica Amzei 21-23."/>
+<meta property="og:image" content="https://londonclub.ro/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="ro_RO"/>
+<meta property="og:locale:alternate" content="en_GB"/>
+<meta property="og:site_name" content="London Club București"/>
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="London Club București | Club de Biliard & Snooker"/>
+<meta name="twitter:description" content="Cel mai elegant club de biliard și snooker din București. Ultracentral — Str. Biserica Amzei 21-23."/>
+<meta name="twitter:image" content="https://londonclub.ro/og-image.jpg"/>
+
+<!-- Local Business Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "London Club București",
+  "description": "Cel mai elegant club de biliard și snooker din București, amplasat într-o clădire istorică ultracentrală.",
+  "url": "https://londonclub.ro",
+  "telephone": "+40788566366",
+  "email": "londonclubamzei@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Strada Biserica Amzei 21-23",
+    "addressLocality": "București",
+    "postalCode": "010354",
+    "addressCountry": "RO"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 44.4453655,
+    "longitude": 26.0954681
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Sunday"],
+      "opens": "12:00",
+      "closes": "00:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Friday","Saturday"],
+      "opens": "12:00",
+      "closes": "01:00"
+    }
+  ],
+  "priceRange": "$$",
+  "currenciesAccepted": "RON",
+  "paymentAccepted": "Cash"
+}
+</script>
+
+<!-- Theme color, mobile -->
+<meta name="theme-color" content="#0a0905"/>
+<meta name="color-scheme" content="dark"/>
+<meta name="format-detection" content="telephone=no"/>
+
+<!-- Critical: preconnect early -->
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+
+<!-- Non-blocking font load — fires after page paint -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Raleway:wght@200;300&family=DM+Sans:wght@300;400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"/>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Raleway:wght@200;300&family=DM+Sans:wght@300;400;500&display=swap"/></noscript>
+<style>
+/* ===== CRITICAL CSS — above the fold only ===== */
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --black:#0a0905;--off-black:#111009;--surface:#161410;
+  --gold:#c9a84c;--gold-light:#e6c97a;
+  --cream:#f0ead8;--cream-muted:#b8ae94;
+  --border:rgba(201,168,76,0.2);--border-solid:#2a2820;
+}
+/* Defer scroll-behavior — not needed for FCP */
+html{text-size-adjust:100%;-webkit-text-size-adjust:100%;}
+img,svg{display:block;max-width:100%;}
+body{background:var(--black);color:var(--cream);font-family:'DM Sans',ui-sans-serif,system-ui,-apple-system,sans-serif;font-weight:300;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+
+/* Reduced motion */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important;}}
+
+/* Focus */
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+
+/* NAV — above fold */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:18px 48px;background:rgba(10,9,5,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);transition:padding 0.3s;}
+nav.scrolled{padding:12px 48px;}
+.nav-logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-weight:300;letter-spacing:0.18em;text-transform:uppercase;color:var(--cream);text-decoration:none;}
+.nav-logo span{color:var(--gold);}
+.nav-right{display:flex;align-items:center;gap:28px;}
+.nav-links{display:flex;gap:24px;list-style:none;}
+.nav-links a{font-size:11px;font-weight:400;letter-spacing:0.14em;text-transform:uppercase;color:var(--cream-muted);text-decoration:none;transition:color 0.2s;}
+.nav-links a:hover{color:var(--gold);}
+.lang-toggle{display:flex;border:1px solid var(--border);overflow:hidden;}
+.lang-btn{font-size:10px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;padding:7px 13px;background:transparent;color:var(--cream-muted);border:none;cursor:pointer;transition:background 0.2s,color 0.2s;}
+.lang-btn.active{background:var(--gold);color:var(--black);}
+.nav-cta{font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--black);background:var(--gold);border:none;padding:10px 20px;cursor:pointer;transition:background 0.2s;white-space:nowrap;}
+.nav-cta:hover{background:var(--gold-light);}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;}
+.hamburger span{display:block;width:22px;height:1px;background:var(--cream-muted);}
+.mobile-menu{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(10,9,5,0.98);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:28px;}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:300;font-style:italic;color:var(--cream);text-decoration:none;letter-spacing:0.04em;transition:color 0.2s;}
+.mobile-menu a:hover{color:var(--gold);}
+.mobile-close{position:absolute;top:24px;right:24px;background:none;border:none;cursor:pointer;font-size:26px;color:var(--cream-muted);}
+.mobile-lang{display:flex;border:1px solid var(--border);margin-top:8px;}
+
+/* HERO — above fold, critical */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 80px;position:relative;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 100%,rgba(201,168,76,0.08) 0%,transparent 70%),radial-gradient(ellipse 40% 30% at 20% 20%,rgba(201,168,76,0.04) 0%,transparent 60%);pointer-events:none;}
+.hero-ornament{width:1px;height:56px;background:linear-gradient(to bottom,transparent,var(--gold));margin:0 auto 28px;will-change:transform,opacity;}
+.hero-tag{font-size:10px;font-weight:400;letter-spacing:0.26em;text-transform:uppercase;color:var(--gold);margin-bottom:24px;will-change:transform,opacity;}
+.hero-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(60px,12vw,112px);font-weight:300;line-height:0.9;letter-spacing:-0.01em;color:var(--cream);margin-bottom:18px;will-change:transform,opacity;}
+.hero-title em{font-style:italic;color:var(--gold);}
+.hero-sub{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(15px,2.5vw,22px);font-weight:300;font-style:italic;color:var(--cream-muted);margin-bottom:48px;letter-spacing:0.05em;will-change:transform,opacity;}
+.hero-actions{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;will-change:transform,opacity;}
+.btn-primary{font-size:11px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:var(--black);background:var(--gold);border:none;padding:14px 34px;cursor:pointer;transition:background 0.2s,transform 0.15s;text-decoration:none;display:inline-block;user-select:none;}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-1px);}
+.btn-primary:active{transform:translateY(0);}
+.btn-ghost{font-size:11px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--cream-muted);background:transparent;border:1px solid var(--border);padding:14px 34px;cursor:pointer;transition:border-color 0.2s,color 0.2s,transform 0.15s;text-decoration:none;display:inline-block;user-select:none;}
+.btn-ghost:hover{border-color:var(--gold);color:var(--cream);transform:translateY(-1px);}
+.btn-ghost:active{transform:translateY(0);}
+.hero-scroll{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;opacity:0.4;}
+.scroll-line{width:1px;height:40px;background:var(--cream-muted);animation:pulse 2s ease-in-out infinite;}
+@keyframes pulse{0%,100%{opacity:0.3;}50%{opacity:0.9;}}
+
+/* HERO ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(32px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+@keyframes scaleDown{from{opacity:0;transform:scaleY(0);}to{opacity:1;transform:scaleY(1);}}
+.hero-ornament{animation:scaleDown 0.8s cubic-bezier(0.16,1,0.3,1) 0.1s both;}
+.hero-tag{animation:fadeUp 0.7s cubic-bezier(0.16,1,0.3,1) 0.35s both;}
+.hero-title{animation:fadeUp 0.8s cubic-bezier(0.16,1,0.3,1) 0.55s both;}
+.hero-sub{animation:fadeUp 0.7s cubic-bezier(0.16,1,0.3,1) 0.75s both;}
+.hero-actions{animation:fadeUp 0.7s cubic-bezier(0.16,1,0.3,1) 0.95s both;}
+.hero-scroll{animation:fadeIn 1s ease 1.4s both;}
+
+/* DIVIDER — appears near fold */
+.divider{display:flex;align-items:center;gap:24px;padding:0 48px;}
+.divider-line{flex:1;height:1px;background:var(--border);}
+.divider-diamond{width:6px;height:6px;background:var(--gold);transform:rotate(45deg);flex-shrink:0;}
+
+/* FADE IN */
+.fade-in{opacity:0;transform:translateY(22px);transition:opacity 0.7s ease,transform 0.7s ease;will-change:transform,opacity;}
+.fade-in.visible{opacity:1;transform:translateY(0);will-change:auto;}
+
+/* MOBILE NAV */
+@media(max-width:900px){
+  nav{padding:16px 20px;}
+  .nav-links,.nav-cta,.lang-toggle{display:none;}
+  .hamburger{display:flex;}
+}
+@media(max-width:480px){
+  .hero-actions,.cta-actions{flex-direction:column;width:100%;}
+  .btn-primary,.btn-ghost{width:100%;text-align:center;}
+}
+</style>
+
+<!-- Deferred CSS — below fold, non-blocking -->
+<style id="deferred-styles">
+/* content-visibility for below-fold sections */
+.services,.salons,.pricing,.info-bar,.contact-section,.cta{content-visibility:auto;contain-intrinsic-size:0 600px;}
+
+/* SECTIONS */
+.section-label{font-size:10px;font-weight:400;letter-spacing:0.26em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;display:flex;align-items:center;gap:12px;}
+.section-label::before{content:'';display:block;width:24px;height:1px;background:var(--gold);}
+.section-label.centered{justify-content:center;}
+.section-label.centered::before{display:none;}
+
+/* ABOUT */
+.about{padding:100px 48px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;max-width:1200px;margin:0 auto;}
+.about-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(30px,4vw,50px);font-weight:300;line-height:1.1;color:var(--cream);margin-bottom:22px;}
+.about-title em{font-style:italic;color:var(--gold);}
+.about-body{font-size:15px;line-height:1.9;color:var(--cream-muted);margin-bottom:14px;}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);margin-top:40px;}
+.stat{background:var(--black);padding:22px 24px;}
+.stat-num{font-family:'Raleway',ui-sans-serif,sans-serif;font-size:40px;font-weight:200;color:var(--gold);line-height:1;margin-bottom:4px;}
+.stat-label{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--cream-muted);}
+.about-visual{position:relative;}
+.table-illustration{width:100%;aspect-ratio:4/5;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.table-svg-wrap{width:78%;}
+.about-badge{position:absolute;bottom:-16px;right:-16px;background:var(--gold);color:var(--black);padding:18px 22px;font-family:'Cormorant Garamond',Georgia,serif;font-size:13px;font-style:italic;line-height:1.5;max-width:180px;}
+
+/* SERVICES */
+.services{padding:100px 48px;background:var(--surface);}
+.services-header{text-align:center;margin-bottom:60px;}
+.services-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(30px,4vw,50px);font-weight:300;color:var(--cream);margin-bottom:14px;}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);max-width:1200px;margin:0 auto;}
+.service-card{background:var(--off-black);padding:48px 32px;position:relative;overflow:hidden;transition:background 0.3s;}
+.service-card:hover{background:var(--surface);}
+.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 0.4s;}
+.service-card:hover::before{transform:scaleX(1);}
+.service-num{font-family:'Raleway',ui-sans-serif,sans-serif;font-size:60px;font-weight:200;color:rgba(201,168,76,0.1);line-height:1;margin-bottom:20px;}
+.service-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:300;color:var(--cream);margin-bottom:12px;}
+.service-desc{font-size:14px;line-height:1.8;color:var(--cream-muted);margin-bottom:24px;}
+.service-detail{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--border);padding-bottom:4px;display:inline-block;}
+
+/* SALONS */
+.salons{padding:100px 48px;max-width:1200px;margin:0 auto;}
+.salons-header{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end;margin-bottom:56px;}
+.salons-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(30px,4vw,50px);font-weight:300;color:var(--cream);line-height:1.1;}
+.salons-title em{font-style:italic;color:var(--gold);}
+.salons-body{font-size:15px;line-height:1.9;color:var(--cream-muted);}
+.salons-grid{display:grid;grid-template-columns:2fr 1fr;gap:1px;background:var(--border);}
+.salon-card{background:var(--off-black);padding:48px;}
+.salon-tag{font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
+.salon-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:300;color:var(--cream);margin-bottom:12px;}
+.salon-desc{font-size:14px;line-height:1.8;color:var(--cream-muted);}
+
+/* INFO BAR */
+.info-bar{padding:80px 48px;}
+.info-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;}
+.info-section-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;font-weight:300;color:var(--cream);margin-bottom:32px;}
+.hours-row{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--border);font-size:14px;}
+.hours-day{color:var(--cream-muted);}
+.hours-time{font-family:'Raleway',ui-sans-serif,sans-serif;font-size:15px;font-weight:300;color:var(--cream);}
+.contact-item{display:flex;align-items:flex-start;gap:16px;padding:18px 0;border-bottom:1px solid var(--border);}
+.contact-item:last-child{border-bottom:none;}
+.contact-icon{width:34px;height:34px;background:rgba(201,168,76,0.1);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.contact-label{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+.contact-value{font-size:14px;color:var(--cream-muted);line-height:1.6;}
+.contact-value a{color:var(--cream-muted);text-decoration:none;}
+.contact-value a:hover{color:var(--gold);}
+
+/* CONTACT */
+.contact-section{padding:100px 48px;background:var(--surface);}
+.contact-inner{max-width:1200px;margin:0 auto;}
+.contact-header{text-align:center;margin-bottom:60px;}
+.contact-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(30px,4vw,50px);font-weight:300;color:var(--cream);margin-bottom:14px;}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);}
+.contact-form-wrap{background:var(--off-black);padding:48px;}
+.contact-map-wrap{background:var(--off-black);overflow:hidden;min-height:480px;}
+.contact-map-wrap iframe{width:100%;height:100%;border:none;display:block;min-height:480px;filter:grayscale(80%) invert(90%) hue-rotate(180deg);}
+.form-group{margin-bottom:20px;}
+.form-label{display:block;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--cream-muted);margin-bottom:8px;}
+.form-input,.form-select,.form-textarea{width:100%;background:var(--surface);border:1px solid var(--border-solid);color:var(--cream);font-family:'DM Sans',ui-sans-serif,sans-serif;font-size:14px;font-weight:300;padding:12px 14px;transition:border-color 0.2s;outline:none;appearance:none;}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--gold);}
+.form-input::placeholder,.form-textarea::placeholder{color:rgba(184,174,148,0.3);}
+.form-select option{background:var(--surface);color:var(--cream);}
+.form-textarea{resize:vertical;min-height:110px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.form-submit{font-size:11px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:var(--black);background:var(--gold);border:none;padding:14px 36px;cursor:pointer;transition:background 0.2s;width:100%;margin-top:6px;}
+.form-submit:hover{background:var(--gold-light);}
+.form-submit:disabled{opacity:0.6;cursor:not-allowed;}
+.form-success{display:none;text-align:center;padding:48px 24px;}
+.form-success-check{font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;color:var(--gold);font-style:italic;margin-bottom:14px;}
+.form-success-msg{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:8px;}
+.form-success-sub{font-size:14px;color:var(--cream-muted);}
+
+/* CTA */
+.cta{padding:120px 48px;text-align:center;position:relative;overflow:hidden;}
+.cta-bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(201,168,76,0.06) 0%,transparent 70%);pointer-events:none;}
+.cta-line{width:1px;height:72px;background:linear-gradient(to bottom,transparent,var(--gold),transparent);margin:0 auto 48px;}
+.cta-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(38px,6vw,72px);font-weight:300;color:var(--cream);line-height:1.05;margin-bottom:18px;}
+.cta-title em{font-style:italic;color:var(--gold);}
+.cta-sub{font-size:15px;color:var(--cream-muted);margin-bottom:44px;max-width:440px;margin-left:auto;margin-right:auto;line-height:1.75;}
+.cta-actions{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap;}
+.cta-phone{font-size:11px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--cream-muted);text-decoration:none;transition:color 0.2s;}
+.cta-phone:hover{color:var(--gold);}
+
+/* FOOTER */
+footer{background:var(--off-black);padding:36px 48px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
+.footer-logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;font-weight:300;letter-spacing:0.18em;text-transform:uppercase;color:var(--cream-muted);}
+.footer-logo span{color:var(--gold);}
+.footer-copy{font-size:12px;color:rgba(184,174,148,0.35);}
+.footer-links{display:flex;gap:20px;list-style:none;}
+.footer-links a{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(184,174,148,0.45);text-decoration:none;transition:color 0.2s;}
+.footer-links a:hover{color:var(--gold);}
+
+/* PRICING */
+.pricing{padding:100px 48px;background:var(--off-black);}
+.pricing-inner{max-width:800px;margin:0 auto;}
+.pricing-header{text-align:center;margin-bottom:56px;}
+.pricing-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(30px,4vw,50px);font-weight:300;color:var(--cream);}
+.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);margin-bottom:24px;}
+.pricing-card{background:var(--surface);padding:48px 40px;text-align:center;position:relative;transition:background 0.3s;}
+.pricing-card-featured{background:var(--black);}
+.pricing-badge{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--black);font-size:9px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;padding:5px 18px;}
+.pricing-icon{margin-bottom:22px;display:flex;justify-content:center;}
+.pricing-type{font-size:11px;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:var(--cream-muted);margin-bottom:20px;}
+.pricing-amount{font-family:'Raleway',ui-sans-serif,sans-serif;font-size:72px;font-weight:200;color:var(--gold);line-height:1;margin-bottom:8px;display:flex;align-items:baseline;justify-content:center;gap:6px;}
+.pricing-amount .num{display:block;position:relative;}
+.pricing-currency{font-size:28px;vertical-align:middle;}
+.pricing-per{font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--cream-muted);margin-bottom:28px;}
+.pricing-schedule{border-top:1px solid var(--border);padding-top:20px;display:flex;flex-direction:column;gap:6px;}
+.pricing-days{font-size:13px;color:var(--cream);}
+.pricing-hours-range{font-size:12px;color:var(--cream-muted);}
+.pricing-note{font-size:13px;color:rgba(184,174,148,0.45);text-align:center;font-style:italic;}
+
+/* BELOW-FOLD MOBILE */
+@media(max-width:900px){
+  .about{grid-template-columns:1fr;gap:40px;padding:72px 24px;}
+  .about-visual{display:none;}
+  .services{padding:72px 24px;}
+  .services-grid{grid-template-columns:1fr;}
+  .salons{padding:72px 24px;}
+  .salons-header{grid-template-columns:1fr;gap:20px;}
+  .salons-grid{grid-template-columns:1fr;}
+  .salon-card{padding:28px 24px;}
+  .info-bar{padding:64px 24px;}
+  .info-inner{grid-template-columns:1fr;gap:48px;}
+  .contact-section{padding:72px 24px;}
+  .contact-grid{grid-template-columns:1fr;}
+  .contact-map-wrap{min-height:300px;}
+  .contact-map-wrap iframe{min-height:300px;}
+  .contact-form-wrap{padding:28px 20px;}
+  .form-row{grid-template-columns:1fr;}
+  .cta{padding:80px 24px;}
+  footer{padding:28px 20px;flex-direction:column;align-items:flex-start;}
+  .divider{padding:0 20px;}
+  .pricing{padding:72px 24px;}
+  .pricing-grid{grid-template-columns:1fr;}
+  .pricing-amount{font-size:60px;}
+}
+html{scroll-behavior:smooth;}
+</style>
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#about" onclick="closeMobile()" data-ro="Despre noi" data-en="About us">Despre noi</a>
+  <a href="#services" onclick="closeMobile()" data-ro="Mese & Jocuri" data-en="Tables & Games">Mese & Jocuri</a>
+  <a href="#salons" onclick="closeMobile()" data-ro="Saloane private" data-en="Private salons">Saloane private</a>
+  <a href="#pricing" onclick="closeMobile()" data-ro="Tarife" data-en="Pricing">Tarife</a>
+  <a href="#contact" onclick="closeMobile()" data-ro="Contact" data-en="Contact">Contact</a>
+  <div class="mobile-lang">
+    <button class="lang-btn active" id="mobileLangRo" onclick="setLang('ro')">RO</button>
+    <button class="lang-btn" id="mobileLangEn" onclick="setLang('en')">EN</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#" class="nav-logo">London <span>Club</span></a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#about" data-ro="Despre noi" data-en="About us">Despre noi</a></li>
+      <li><a href="#services" data-ro="Mese & Jocuri" data-en="Tables & Games">Mese & Jocuri</a></li>
+      <li><a href="#salons" data-ro="Saloane private" data-en="Private salons">Saloane private</a></li>
+      <li><a href="#pricing" data-ro="Tarife" data-en="Pricing">Tarife</a></li>
+      <li><a href="#contact" data-ro="Contact" data-en="Contact">Contact</a></li>
+    </ul>
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="langRo" onclick="setLang('ro')">RO</button>
+      <button class="lang-btn" id="langEn" onclick="setLang('en')">EN</button>
+    </div>
+    <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-ro="Rezerva acum" data-en="Book now">Rezerva acum</button>
+  </div>
+  <button class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" aria-label="Introducere">
+  <div class="hero-bg"></div>
+  <div class="hero-ornament"></div>
+  <p class="hero-tag" data-ro="Str. Biserica Amzei 21 · Ultracentral · București" data-en="Str. Biserica Amzei 21 · City Centre · Bucharest">Str. Biserica Amzei 21 · Ultracentral · București</p>
+  <h1 class="hero-title">London<br><em>Club</em></h1>
+  <p class="hero-sub" data-ro="Biliard & Snooker · Saloane private · Bar select" data-en="Billiards & Snooker · Private salons · Select bar">Biliard & Snooker · Saloane private · Bar select</p>
+  <div class="hero-actions">
+    <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'});" data-ro="Rezerva o masa" data-en="Book a table">Rezerva o masa</button>
+    <button class="btn-ghost" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'});" data-ro="Tarife" data-en="Pricing">Tarife</button>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div></div>
+</section>
+
+<div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+
+<!-- ABOUT -->
+<section class="about" id="about" aria-label="Despre noi">
+  <div class="fade-in">
+    <p class="section-label" data-ro="Povestea noastra" data-en="Our story">Povestea noastra</p>
+    <h2 class="about-title" data-ro="O alta <em>dimensiune</em> a jocului" data-en="A different <em>dimension</em> of the game">O alta <em>dimensiune</em> a jocului</h2>
+    <p class="about-body" data-ro="Intr-una dintre cele mai elegante cladiri istorice din inima Bucurestiului, London Club iti ofera un cadru unic in care rafinamentul si joaca se intalnesc. Fiecare detaliu — de la mesele de biliard profesionale la saloanele private izolate fonic — a fost gandit pentru cei care apreciaza mai mult decat un simplu joc." data-en="Located in one of Bucharest's most elegant historic buildings, London Club offers a unique setting where refinement and play meet. Every detail — from the professional billiard tables to the soundproofed private salons — has been crafted for those who appreciate more than just a game.">Intr-una dintre cele mai elegante cladiri istorice din inima Bucurestiului, London Club iti ofera un cadru unic in care rafinamentul si joaca se intalnesc. Fiecare detaliu — de la mesele de biliard profesionale la saloanele private izolate fonic — a fost gandit pentru cei care apreciaza mai mult decat un simplu joc.</p>
+    <p class="about-body" data-ro="Vino singur sau cu prietenii, organizeaza o reuniune de afaceri sau lasa-te purtat de o seara memorabila intr-un spatiu cu totul aparte." data-en="Come alone or with friends, host a business meeting, or simply let yourself be carried away by a memorable evening in a truly special space.">Vino singur sau cu prietenii, organizeaza o reuniune de afaceri sau lasa-te purtat de o seara memorabila intr-un spatiu cu totul aparte.</p>
+    <div class="stats-grid">
+      <div class="stat"><div class="stat-num">9</div><div class="stat-label" data-ro="Mese de biliard" data-en="Pool tables">Mese de biliard</div></div>
+      <div class="stat"><div class="stat-num">1</div><div class="stat-label" data-ro="Masa de snooker" data-en="Snooker table">Masa de snooker</div></div>
+      <div class="stat"><div class="stat-num">★4.5</div><div class="stat-label" data-ro="Rating Google" data-en="Google rating">Rating Google</div></div>
+      <div class="stat"><div class="stat-num">10+</div><div class="stat-label" data-ro="Ani de excelenta" data-en="Years of excellence">Ani de excelenta</div></div>
+    </div>
+  </div>
+  <div class="about-visual fade-in">
+    <div class="table-illustration">
+      <div class="table-svg-wrap">
+        <svg viewBox="0 0 260 180" xmlns="http://www.w3.org/2000/svg">
+          <!-- Table -->
+          <rect x="10" y="20" width="240" height="140" rx="8" fill="#1a3a2a" stroke="#c9a84c" stroke-width="1.5"/>
+          <rect x="10" y="20" width="240" height="14" fill="rgba(201,168,76,0.07)"/>
+          <rect x="10" y="146" width="240" height="14" fill="rgba(201,168,76,0.07)"/>
+          <!-- Pockets -->
+          <circle cx="18" cy="27" r="5" fill="#0a0905"/><circle cx="242" cy="27" r="5" fill="#0a0905"/>
+          <circle cx="18" cy="153" r="5" fill="#0a0905"/><circle cx="242" cy="153" r="5" fill="#0a0905"/>
+          <circle cx="130" cy="22" r="4" fill="#0a0905"/><circle cx="130" cy="158" r="4" fill="#0a0905"/>
+          <!-- Cushion inner line -->
+          <rect x="22" y="30" width="216" height="120" rx="2" fill="none" stroke="rgba(201,168,76,0.2)" stroke-width="0.5"/>
+          <!-- Cue ball -->
+          <circle cx="80" cy="90" r="7" fill="#fff"/>
+          <!-- RACK: 15 balls in tight triangle, apex pointing left toward cue ball -->
+          <!-- R = 6.5, row spacing dy=11.26, col spacing dx=13 -->
+          <!-- Row 1 (apex): 1 ball at x=155 -->
+          <circle cx="155" cy="90" r="6.5" fill="#f5c518"/><!-- 1 ball (yellow) -->
+          <!-- Row 2: 2 balls -->
+          <circle cx="168" cy="83.5" r="6.5" fill="#cc3333"/>
+          <circle cx="168" cy="96.5" r="6.5" fill="#cc3333"/>
+          <!-- Row 3: 3 balls -->
+          <circle cx="181" cy="77" r="6.5" fill="#cc3333"/>
+          <circle cx="181" cy="90" r="6.5" fill="#111" stroke="rgba(255,255,255,0.3)" stroke-width="0.8"/><!-- 8 ball -->
+          <circle cx="181" cy="103" r="6.5" fill="#f5c518"/>
+          <!-- Row 4: 4 balls -->
+          <circle cx="194" cy="70.5" r="6.5" fill="#cc3333"/>
+          <circle cx="194" cy="83.5" r="6.5" fill="#f5c518"/>
+          <circle cx="194" cy="96.5" r="6.5" fill="#cc3333"/>
+          <circle cx="194" cy="109.5" r="6.5" fill="#cc3333"/>
+          <!-- Row 5: 5 balls -->
+          <circle cx="207" cy="64" r="6.5" fill="#f5c518"/>
+          <circle cx="207" cy="77" r="6.5" fill="#cc3333"/>
+          <circle cx="207" cy="90" r="6.5" fill="#f5c518"/>
+          <circle cx="207" cy="103" r="6.5" fill="#cc3333"/>
+          <circle cx="207" cy="116" r="6.5" fill="#f5c518"/>
+        </svg>
+      </div>
+    </div>
+    <div class="about-badge" data-ro="Cel mai elegant club de biliard din București" data-en="Bucharest's most elegant billiard club">Cel mai elegant club de biliard din București</div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+
+<!-- SERVICES -->
+<section class="services" id="services" aria-label="Servicii">
+  <div class="services-header fade-in">
+    <p class="section-label centered" data-ro="Oferta noastra" data-en="What we offer">Oferta noastra</p>
+    <h2 class="services-title" data-ro="Tot ce ai nevoie pentru o seara perfecta" data-en="Everything you need for a perfect evening">Tot ce ai nevoie pentru o seara perfecta</h2>
+  </div>
+  <div class="services-grid">
+    <div class="service-card fade-in">
+      <div class="service-num">01</div>
+      <h3 class="service-name" data-ro="Biliard Pool" data-en="Pool Billiards">Biliard Pool</h3>
+      <p class="service-desc" data-ro="Noua mese profesionale de pool, perfect intretinute. Disponibile pentru joc casual sau competitiv, intr-un cadru intim si elegant." data-en="Nine professional pool tables, perfectly maintained. Available for casual or competitive play in an intimate, elegant setting.">Noua mese profesionale de pool, perfect intretinute. Disponibile pentru joc casual sau competitiv, intr-un cadru intim si elegant.</p>
+      <span class="service-detail" data-ro="9 mese disponibile" data-en="9 tables available">9 mese disponibile</span>
+    </div>
+    <div class="service-card fade-in">
+      <div class="service-num">02</div>
+      <h3 class="service-name">Snooker</h3>
+      <p class="service-desc" data-ro="Masa de snooker situata intr-un salon izolat, dedicata celor care cauta concentrare maxima si atmosfera britanica autentica." data-en="A snooker table in a soundproofed salon, dedicated to those who seek maximum focus and authentic British atmosphere.">Masa de snooker situata intr-un salon izolat, dedicata celor care cauta concentrare maxima si atmosfera britanica autentica.</p>
+      <span class="service-detail" data-ro="Salon privat dedicat" data-en="Dedicated private salon">Salon privat dedicat</span>
+    </div>
+    <div class="service-card fade-in">
+      <div class="service-num">03</div>
+      <h3 class="service-name" data-ro="Bar select" data-en="Select Bar">Bar select</h3>
+      <p class="service-desc" data-ro="O selectie atenta de beri artizanale, cocktailuri si bauturi fine. Serviciu la masa, rapid si discret, fara sa-ti intrerupi jocul." data-en="A carefully curated selection of craft beers, cocktails, and fine drinks. Table service — quick and discreet, so your game is never interrupted.">O selectie atenta de beri artizanale, cocktailuri si bauturi fine. Serviciu la masa, rapid si discret, fara sa-ti intrerupi jocul.</p>
+      <span class="service-detail" data-ro="Craft beer & cocktailuri" data-en="Craft beer & cocktails">Craft beer & cocktailuri</span>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing" aria-label="Tarife">
+  <div class="pricing-inner">
+    <div class="pricing-header fade-in">
+      <p class="section-label centered" data-ro="Tarife" data-en="Pricing">Tarife</p>
+      <h2 class="pricing-title" data-ro="Simplu si transparent" data-en="Simple and transparent">Simplu si transparent</h2>
+    </div>
+    <div class="pricing-grid fade-in">
+      <div class="pricing-card">
+        <div class="pricing-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+            <rect x="4" y="10" width="40" height="28" rx="4" stroke="#c9a84c" stroke-width="1.2" fill="none"/>
+            <circle cx="24" cy="18" r="3" fill="#fff"/>
+            <circle cx="18" cy="24" r="3" fill="#c9a84c"/>
+            <circle cx="30" cy="24" r="3" fill="#cc3333"/>
+            <circle cx="24" cy="30" r="3" fill="#cc3333"/>
+          </svg>
+        </div>
+        <p class="pricing-type" data-ro="Biliard Pool" data-en="Pool Billiards">Biliard Pool</p>
+        <div class="pricing-amount"><span class="num" style="top:-4px;">55</span> <span class="pricing-currency">lei</span></div>
+        <p class="pricing-per" data-ro="pe ora" data-en="per hour">pe ora</p>
+        <div class="pricing-schedule">
+          <span class="pricing-days" data-ro="Luni – Joi & Duminica" data-en="Mon – Thu & Sunday">Luni – Joi & Duminica</span>
+          <span class="pricing-hours-range">12:00 – 00:00</span>
+          <span class="pricing-days" style="margin-top:6px;" data-ro="Vineri – Sambata" data-en="Friday – Saturday">Vineri – Sambata</span>
+          <span class="pricing-hours-range">12:00 – 01:00</span>
+        </div>
+      </div>
+      <div class="pricing-card pricing-card-featured">
+        <div class="pricing-badge" data-ro="Snooker" data-en="Snooker">Snooker</div>
+        <div class="pricing-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+            <rect x="2" y="8" width="44" height="32" rx="4" stroke="#c9a84c" stroke-width="1.2" fill="none"/>
+            <circle cx="24" cy="15" r="3.5" fill="#fff"/>
+            <circle cx="20" cy="22" r="3" fill="#c9a84c"/>
+            <circle cx="28" cy="22" r="3" fill="#cc3333"/>
+            <circle cx="16" cy="29" r="3" fill="#cc3333"/>
+            <circle cx="24" cy="29" r="3" fill="#111" stroke="rgba(201,168,76,0.5)" stroke-width="0.5"/>
+            <circle cx="32" cy="29" r="3" fill="#cc3333"/>
+          </svg>
+        </div>
+        <p class="pricing-type" data-ro="Snooker" data-en="Snooker">Snooker</p>
+        <div class="pricing-amount"><span class="num" style="top:0;">60</span> <span class="pricing-currency">lei</span></div>
+        <p class="pricing-per" data-ro="pe ora" data-en="per hour">pe ora</p>
+        <div class="pricing-schedule">
+          <span class="pricing-days" data-ro="Luni – Joi & Duminica" data-en="Mon – Thu & Sunday">Luni – Joi & Duminica</span>
+          <span class="pricing-hours-range">12:00 – 00:00</span>
+          <span class="pricing-days" style="margin-top:6px;" data-ro="Vineri – Sambata" data-en="Friday – Saturday">Vineri – Sambata</span>
+          <span class="pricing-hours-range">12:00 – 01:00</span>
+        </div>
+      </div>
+    </div>
+    <p class="pricing-note fade-in" data-ro="* Tarifele sunt per masa, nu per persoana. Numarul de jucatori nu afecteaza pretul." data-en="* Rates are per table, not per person. The number of players does not affect the price.">* Tarifele sunt per masa, nu per persoana. Numarul de jucatori nu afecteaza pretul.</p>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+
+<!-- SALONS -->
+<section class="salons" id="salons" aria-label="Saloane private">
+  <div class="salons-header fade-in">
+    <div>
+      <p class="section-label" data-ro="Exclusiv" data-en="Exclusive">Exclusiv</p>
+      <h2 class="salons-title" data-ro="Saloane <em>private</em>" data-en="<em>Private</em> salons">Saloane <em>private</em></h2>
+    </div>
+    <p class="salons-body" data-ro="Pentru grupuri, corporate events sau pur si simplu o seara mai intima — spatiile private London Club ofera discretie totala si atmosfera inconfundabila." data-en="For groups, corporate events, or simply a more intimate evening — London Club's private spaces offer total discretion and an unmistakable atmosphere.">Pentru grupuri, corporate events sau pur si simplu o seara mai intima — spatiile private London Club ofera discretie totala si atmosfera inconfundabila.</p>
+  </div>
+  <div class="salons-grid fade-in">
+    <div class="salon-card">
+      <p class="salon-tag" data-ro="Rezervare privata" data-en="Private booking">Rezervare privata</p>
+      <h3 class="salon-name" data-ro="Salonul principal" data-en="The main salon">Salonul principal</h3>
+      <p class="salon-desc" data-ro="Spatiu generos, cu acces la mai multe mese simultan. Ideal pentru petreceri private, teambuilding-uri sau reuniuni de afaceri intr-un cadru deosebit, departe de agitatie." data-en="A generous space with access to multiple tables simultaneously. Ideal for private parties, team buildings, or business gatherings in a distinguished setting, away from the crowds.">Spatiu generos, cu acces la mai multe mese simultan. Ideal pentru petreceri private, teambuilding-uri sau reuniuni de afaceri intr-un cadru deosebit, departe de agitatie.</p>
+    </div>
+    <div class="salon-card" style="display:flex;flex-direction:column;justify-content:flex-end;">
+      <p class="salon-tag" data-ro="Snooker exclusiv" data-en="Exclusive snooker">Snooker exclusiv</p>
+      <h3 class="salon-name" data-ro="Salonul Snooker" data-en="The Snooker Salon">Salonul Snooker</h3>
+      <p class="salon-desc" data-ro="Izolat fonic, dedicat celor care iau jocul in serios — sau vor doar sa se simta asa." data-en="Soundproofed and dedicated to those who take the game seriously — or simply want to feel that way.">Izolat fonic, dedicat celor care iau jocul in serios — sau vor doar sa se simta asa.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-line"></div><div class="divider-diamond"></div><div class="divider-line"></div></div>
+
+<!-- INFO -->
+<section class="info-bar" aria-label="Program si contact">
+  <div class="info-inner">
+    <div class="fade-in">
+      <h3 class="info-section-title" data-ro="Program" data-en="Opening hours">Program</h3>
+      <div class="hours-row"><span class="hours-day" data-ro="Luni – Joi" data-en="Monday – Thursday">Luni – Joi</span><span class="hours-time">12:00 – 00:00</span></div>
+      <div class="hours-row"><span class="hours-day" data-ro="Vineri" data-en="Friday">Vineri</span><span class="hours-time">12:00 – 01:00</span></div>
+      <div class="hours-row"><span class="hours-day" data-ro="Sambata" data-en="Saturday">Sambata</span><span class="hours-time">12:00 – 01:00</span></div>
+      <div class="hours-row" style="border-bottom:none;"><span class="hours-day" data-ro="Duminica" data-en="Sunday">Duminica</span><span class="hours-time">12:00 – 00:00</span></div>
+    </div>
+    <div class="fade-in">
+      <h3 class="info-section-title" data-ro="Gaseste-ne" data-en="Find us">Gaseste-ne</h3>
+      <div class="contact-item">
+        <div class="contact-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.5C5.5 1.5 3.5 3.5 3.5 6c0 3.5 4.5 8.5 4.5 8.5s4.5-5 4.5-8.5c0-2.5-2-4.5-4.5-4.5z" stroke="#c9a84c" stroke-width="1" fill="none"/><circle cx="8" cy="6" r="1.5" stroke="#c9a84c" stroke-width="1" fill="none"/></svg></div>
+        <div><p class="contact-label" data-ro="Adresa" data-en="Address">Adresa</p><p class="contact-value">Str. Biserica Amzei 21-23, Sector 1, București</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 3h3l1.5 3.5L6 8s1 2 4 4l1.5-1.5L15 12v3s-3 1-6-1C5 12 3 8 3 5V3z" stroke="#c9a84c" stroke-width="1" fill="none"/></svg></div>
+        <div><p class="contact-label" data-ro="Telefon" data-en="Phone">Telefon</p><p class="contact-value"><a href="tel:+40788566366">+40 788 566 366</a></p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1.5" y="3.5" width="13" height="9" rx="1" stroke="#c9a84c" stroke-width="1" fill="none"/><path d="M1.5 5l6.5 4.5L14.5 5" stroke="#c9a84c" stroke-width="1" fill="none"/></svg></div>
+        <div><p class="contact-label">Email</p><p class="contact-value"><a href="mailto:londonclubamzei@gmail.com">londonclubamzei@gmail.com</a></p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#c9a84c" stroke-width="1" fill="none"/><path d="M8 2v6l3 2" stroke="#c9a84c" stroke-width="1" stroke-linecap="round" fill="none"/></svg></div>
+        <div><p class="contact-label">Metro</p><p class="contact-value" data-ro="Statia Piata Romana (2 min mers pe jos)" data-en="Piata Romana station (2 min walk)">Statia Piata Romana (2 min mers pe jos)</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM + MAP -->
+<section class="contact-section" id="contact" aria-label="Formular contact">
+  <div class="contact-inner">
+    <div class="contact-header fade-in">
+      <p class="section-label centered" data-ro="Scrie-ne" data-en="Write to us">Scrie-ne</p>
+      <h2 class="contact-title" data-ro="Ia legatura cu noi" data-en="Get in touch">Ia legatura cu noi</h2>
+    </div>
+    <div class="contact-grid fade-in">
+      <div class="contact-form-wrap">
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" data-ro="Nume *" data-en="Name *">Nume *</label>
+              <input class="form-input" type="text" name="name" required placeholder="Ion Popescu"/>
+            </div>
+            <div class="form-group">
+              <label class="form-label" data-ro="Telefon" data-en="Phone">Telefon</label>
+              <input class="form-input" type="tel" name="phone" placeholder="+40 7xx xxx xxx"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email *</label>
+            <input class="form-input" type="email" name="email" required placeholder="email@exemplu.ro"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-ro="Subiect" data-en="Subject">Subiect</label>
+            <select class="form-select" name="subject">
+              <option value="" data-ro="Alege un subiect..." data-en="Choose a subject...">Alege un subiect...</option>
+              <option value="pool" data-ro="Masa de biliard (pool)" data-en="Pool table">Masa de biliard (pool)</option>
+              <option value="snooker" data-ro="Masa de snooker" data-en="Snooker table">Masa de snooker</option>
+              <option value="private" data-ro="Salon privat" data-en="Private salon">Salon privat</option>
+              <option value="event" data-ro="Eveniment privat / corporate" data-en="Private / corporate event">Eveniment privat / corporate</option>
+              <option value="other" data-ro="Alta intrebare" data-en="Other enquiry">Alta intrebare</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-ro="Mesaj *" data-en="Message *">Mesaj *</label>
+            <textarea class="form-textarea" name="message" required placeholder="..."></textarea>
+          </div>
+          <button type="submit" class="form-submit" id="formSubmit" data-ro="Trimite mesajul" data-en="Send message">Trimite mesajul</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="form-success-check">✓</div>
+          <p class="form-success-msg" data-ro="Mesaj trimis!" data-en="Message sent!">Mesaj trimis!</p>
+          <p class="form-success-sub" data-ro="Te vom contacta in cel mai scurt timp posibil." data-en="We'll get back to you as soon as possible.">Te vom contacta in cel mai scurt timp posibil.</p>
+        </div>
+      </div>
+      <div class="contact-map-wrap">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2848.3!2d26.0928932!3d44.4453693!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b1ff51f609fa5f%3A0xee1d696dd7dd9f30!2sLondon%20Club!5e0!3m2!1sro!2sro!4v1700000000000!5m2!1sro!2sro"
+          width="100%"
+          height="100%"
+          style="border:0;display:block;min-height:480px;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Locatia London Club pe Google Maps — Str. Biserica Amzei 21-23, București">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" aria-label="Rezervare">
+  <div class="cta-bg"></div>
+  <div class="cta-line"></div>
+  <h2 class="cta-title" data-ro="Rezerva seara<br><em>ta perfecta</em>" data-en="Book your<br><em>perfect evening</em>">Rezerva seara<br><em>ta perfecta</em></h2>
+  <p class="cta-sub" data-ro="O masa te asteapta. Fie ca esti cu prietenii sau in afaceri, London Club iti pune la dispozitie tot ce ai nevoie." data-en="A table is waiting for you. Whether you're with friends or on business, London Club has everything you need.">O masa te asteapta. Fie ca esti cu prietenii sau in afaceri, London Club iti pune la dispozitie tot ce ai nevoie.</p>
+  <div class="cta-actions">
+    <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-ro="Scrie-ne acum" data-en="Write to us">Scrie-ne acum</button>
+    <a href="tel:+40788566366" class="cta-phone">+40 788 566 366</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">London <span>Club</span></div>
+  <p class="footer-copy" data-ro="© 2026 London Club București · Toate drepturile rezervate" data-en="© 2026 London Club Bucharest · All rights reserved">© 2026 London Club București · Toate drepturile rezervate</p>
+  <ul class="footer-links">
+    <li><a href="https://www.facebook.com/londonclubsnooker/" target="_blank" rel="noopener">Facebook</a></li>
+    <li><a href="https://maps.google.com/?q=Strada+Biserica+Amzei+21,+Bucuresti" target="_blank" rel="noopener">Google Maps</a></li>
+  </ul>
+</footer>
+
+<script>
+// GLOBAL functions (called from onclick in HTML)
+let lang = 'ro';
+
+function setLang(l) {
+  lang = l;
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-ro]').forEach(el => {
+    const t = l === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-ro');
+    if (t) el.innerHTML = t;
+  });
+  document.querySelectorAll('select option[data-ro]').forEach(opt => {
+    const t = l === 'en' ? opt.getAttribute('data-en') : opt.getAttribute('data-ro');
+    if (t) opt.textContent = t;
+  });
+  ['langRo','mobileLangRo'].forEach(id => { const el = document.getElementById(id); if(el) el.classList.toggle('active', l === 'ro'); });
+  ['langEn','mobileLangEn'].forEach(id => { const el = document.getElementById(id); if(el) el.classList.toggle('active', l === 'en'); });
+}
+
+function closeMobile() {
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// DOM-dependent listeners — deferred until DOM ready
+document.addEventListener('DOMContentLoaded', function() {
+
+  // NAV SCROLL
+  window.addEventListener('scroll', () => {
+    document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 60);
+  }, { passive: true });
+
+  // MOBILE MENU
+  document.getElementById('hamburger').addEventListener('click', () => {
+    document.getElementById('mobileMenu').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  });
+  document.getElementById('mobileClose').addEventListener('click', closeMobile);
+
+  // FADE IN (IntersectionObserver)
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+  // CONTACT FORM (Formspree)
+  // Replace YOUR_FORM_ID with your ID from formspree.io
+  const FORMSPREE_ID = 'YOUR_FORM_ID';
+  const form = document.getElementById('contactForm');
+  const btn = document.getElementById('formSubmit');
+  const success = document.getElementById('formSuccess');
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    btn.disabled = true;
+    btn.textContent = lang === 'en' ? 'Sending...' : 'Se trimite...';
+    try {
+      const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      });
+      if (res.ok) {
+        form.style.display = 'none';
+        success.style.display = 'block';
+        success.querySelectorAll('[data-ro]').forEach(el => {
+          const t = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-ro');
+          if (t) el.textContent = t;
+        });
+      } else throw new Error();
+    } catch {
+      btn.disabled = false;
+      btn.textContent = lang === 'en' ? 'Send message' : 'Trimite mesajul';
+      alert(lang === 'en' ? 'Something went wrong. Please call us directly.' : 'Ceva nu a functionat. Suna-ne direct.');
+    }
+  });
+
+});
+</script>
+</body>
+</html>
