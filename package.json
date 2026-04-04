@@ -1,0 +1,19 @@
+{
+  "name": "london-club-demo",
+  "version": "1.0.0",
+  "description": "London Club București - Club de Biliard & Snooker",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": [
+    "billiard",
+    "snooker",
+    "london-club"
+  ],
+  "author": "London Club București",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
