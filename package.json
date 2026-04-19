@@ -1,0 +1,23 @@
+{
+  "name": "london-club-demo",
+  "version": "1.0.0",
+  "description": "London Club București - Elegant billiard and snooker club website",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MateiM26/london-club-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MateiM26/london-club-demo/issues"
+  },
+  "homepage": "https://github.com/MateiM26/london-club-demo#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
